@@ -14,5 +14,5 @@ public interface CustomerService extends CrudApiHandler<CustomerRequest, Custome
 
     CustomerAddressResponse addCustomerAddress(Long custommerId, CustomerAddressRequest request);
 
-    List<Customer> getCustomer(LocalDateTime createdAt, CreateDateRequest request);
+    List<Customer> getCustomer(CreateDateRequest request);
 }

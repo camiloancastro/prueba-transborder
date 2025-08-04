@@ -36,10 +36,9 @@ public class CustomerController {
     }
 
     @PostMapping(value = "{id}/list-clients-by-createDate")
-    public ResponseEntity<Customer> getCustomersByDate(@PathVariable Long id,
-                                                       @RequestBody CreateDateRequest request) {
+    public ResponseEntity<Customer> getCustomersByDate(@RequestBody CreateDateRequest request) {
 
-        return ResponseEntity.ok(customerService.getCustomer(id, request));
+        return ResponseEntity.ok((Customer) customerService.getCustomer(request));
     }
 
 }

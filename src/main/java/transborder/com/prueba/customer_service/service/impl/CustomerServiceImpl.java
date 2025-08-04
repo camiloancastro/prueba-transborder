@@ -53,7 +53,7 @@ public class CustomerServiceImpl implements CustomerService {
 
 
     @Override
-    public List<Customer> getCustomer(LocalDateTime createdAt, CreateDateRequest request) {
+    public List<Customer> getCustomer(CreateDateRequest request) {
         return customerRepository.findAll()
                 .stream()
                 .filter(c -> c.getCreateDate().equals(request.getCreateDate()))
