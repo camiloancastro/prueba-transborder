@@ -6,5 +6,6 @@ public class CustomerResponse {
     private String city;
     private String postalCode;
     private String country;
+    private CustomerAddressResponse customerAddressResponse;
 
 }
